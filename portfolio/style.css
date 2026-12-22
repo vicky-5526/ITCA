@@ -21,7 +21,7 @@ body {
   justify-content: space-between;
   background: rgba(10, 29, 52, 0.72);
   border: 1px solid rgba(143, 201, 255, 0.12);
-  border-radius: 18px;
+  border-radius: 12px;
   box-shadow: 0 18px 45px rgba(2, 10, 24, 0.28);
   backdrop-filter: blur(14px);
 }
@@ -124,4 +124,8 @@ footer {
     margin-bottom: 20px;
     padding: 22px;
   }
+}
+
+#name{
+  font-size: 20px;
 }
